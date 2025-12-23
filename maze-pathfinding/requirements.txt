@@ -1,0 +1,6 @@
+# Maze Pathfinding Project Requirements
+# This project uses only standard Python libraries
+# No external dependencies required
+
+# Python version
+python>=3.8
